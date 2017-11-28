@@ -87,8 +87,8 @@ It is needless to say that a lot of valuable insights is missed when unstructure
 
 Here are a sample of the problems that are encountered by IT specialists and Data Scientists encounter in their day to day life:
 * In an existing  long running software project, there are huge number of document artifacts generated – requirements, defects, testcases, tasks. Can the unstructured text content in the artifacts be analyzed to generate a mapping between requirements, defects, testcases etc. The insights generated can be used for test case execution optimization or generation of new testcases in areas where there are more defects.
-* A car has multiple systems. Every system has a text manual. Is it possible to extract important information from the manual to answer common queries. It has to be augmented with appropriate responses from online portals. This requires a query text to be correlated with text in the manuals and online portals.
-* A prototype needs to be built to show case a complete end to end analytics solution involving text analytics to a prospective customer.
+* A car has multiple systems. Every system has a text manual. Is it possible to extract important information from the manual to answer common queries. It has to be augmented with appropriate responses from online portals. This requires a query text to be correlated with text in the manuals and online portals. 
+* A prototype needs to be built to show case a complete end to end analytics solution involving text analytics to a prospective customer **with an interactive visualization**.
 
 The composite pattern demonstrates a methodology to build a complete end to end text analytics solution for such problems. The methodology can be applied to problems in any domain. It can shorten the time to build a solution with re-usable patterns. 
 
