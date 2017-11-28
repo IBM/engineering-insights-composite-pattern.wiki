@@ -92,7 +92,9 @@ Here are a sample of the problems that are encountered by IT specialists and Dat
 
 The composite pattern demonstrates a methodology to build a complete end to end text analytics solution for such problems. The methodology can be applied to problems in any domain. It can shorten the time to build a solution with re-usable patterns. 
 
-At the end of this pattern, the developer will learn to build a complete text analytics solution with customization using IBM Data Science Experience, Python NLTK, IBM Cloud services, Watson services and Orient DB. 
+The pattern also demonstrates an **interactive user interface using D3.js** which allows an user to drill down to get more insights on the artifacts. D3.js is a JavaScript library for producing dynamic, interactive data visualizations in web browsers. It makes use of the widely implemented SVG, HTML5, and CSS standards.
+
+At the end of this pattern, the developer will learn to build an interactive text analytics solution with customization using IBM Data Science Experience, Python NLTK, IBM Cloud services, Watson services, D3.js and Orient DB. 
 
 View the entire [Engineering Insights from artifacts generated in the software development and maintenance lifecycle] (https://github.com/IBM/engineering-insights-composite-pattern/) Journey, including demos, code, and more!
 
