@@ -35,7 +35,7 @@ N/A
 
 # Video
 
-TODO
+https://youtu.be/O4_eAFaYanY
 
 # Overview
 
@@ -65,42 +65,4 @@ This composite pattern demonstrates a methodology to derive insights with IBM Cl
 
 * [Watson Natural Language Understanding](https://console.bluemix.net/catalog/services/natural-language-understanding/?cm_sp=dw-bluemix-_-code-_-devcenter): An IBM Cloud service that can analyze text to extract meta-data from content such as concepts, entities, keywords, categories, sentiment, emotion, relations, semantic roles, using natural language understanding.
 
-* [Node-RED](https://console.bluemix.net/catalog/starters/node-red-starter): Node-RED is a programming tool for wiring together APIs and online services.
-
-* [OrientDB](http://orientdb.com/orientdb/): A Multi-Model Open Source NoSQL DBMS.
-
-* [Kubernetes Clusters](https://console.bluemix.net/containers-kubernetes/launch): an open-source system for automating deployment, scaling, and management of containerized applications.
-
-## Featured technologies
-
-* [Data Science](https://medium.com/ibm-data-science-experience/): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
-
-* [Natural Language Processing](https://en.wikipedia.org/wiki/Natural_language_processing)
-
-* [Graph Database](https://en.wikipedia.org/wiki/Graph_database): A graph database is a database that uses graph structures for semantic queries with nodes, edges, and properties to represent and store data. A key concept of the system is the graph (or edge or relationship), which directly relates data items in the store. The relationships allow data in the store to be linked together directly, and in many cases retrieved with one operation.
-
-# Blog
-
-Title -  Explore and get insights on unstructured text data in any domain
-
-It is needless to say that a lot of valuable insights is missed when unstructured data is not analyzed. The percentage of unstructured data that is generated has increased exponentially in the digital world over the last decade.  In order to have a competitive advantage with respect to decision making, it is essential to extract all the important insights from the unstructured data. 
-
-Here are a sample of the problems that are encountered by IT specialists and Data Scientists in their day to day life:
-* In an existing  long running software project, there are huge number of document artifacts generated – requirements, defects, testcases, tasks. Can the unstructured text content in the artifacts be analyzed to generate a mapping between requirements, defects, testcases etc. The insights generated can be used for test case execution optimization or generation of new testcases in areas where there are more defects.
-* A car has multiple systems. Every system has a text manual. Is it possible to extract important information from the manual to answer common queries. It has to be augmented with appropriate responses from online portals. This requires a query text to be correlated with text in the manuals and online portals. 
-* A prototype needs to be built to show case a complete end to end analytics solution involving text analytics to a prospective customer **with an interactive visualization**.
-
-The composite pattern demonstrates a methodology to build a complete end to end text analytics solution for such problems. The methodology can be applied to problems in any domain. It can shorten the time to build a solution with re-usable patterns. 
-
-The pattern also demonstrates an **interactive user interface using D3.js** which allows an user to drill down to get more insights on the artifacts. D3.js is a JavaScript library for producing dynamic, interactive data visualizations in web browsers. It makes use of the widely implemented SVG, HTML5, and CSS standards.
-
-At the end of this pattern, the developer will learn to build an interactive text analytics solution with customization using IBM Data Science Experience, Python NLTK, IBM Cloud services, Watson services, D3.js and Orient DB. 
-
-View the entire [Engineering Insights from artifacts generated in the software development and maintenance lifecycle] (https://github.com/IBM/engineering-insights-composite-pattern/) Journey, including demos, code, and more!
-
-# Links
-* [Extend Watson text classification](https://github.com/IBM/watson-document-classifier)
-* [Correlate documents](https://github.com/IBM/watson-document-co-relation)  
-* [Store, graph, and derive insights from interconnected data](https://github.com/IBM/graph-db-insights)
-* [Orchestrate data science workflows using Node-RED](https://github.com/IBM/node-red-dsx-workflow)
-
+* [Node-RED](https://console.bluemix.net/catalog/starters/
