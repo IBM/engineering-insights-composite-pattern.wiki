@@ -99,8 +99,7 @@ At the end of this pattern, the developer will learn to build an interactive tex
 View the entire [Engineering Insights from artifacts generated in the software development and maintenance lifecycle] (https://github.com/IBM/engineering-insights-composite-pattern/) Journey, including demos, code, and more!
 
 # Links
-* [Extend Watson text classification](https://github.com/IBM/watson-document-classifier)
-* [Correlate documents](https://github.com/IBM/watson-document-co-relation)  
-* [Store, graph, and derive insights from interconnected data](https://github.com/IBM/graph-db-insights)
-* [Orchestrate data science workflows using Node-RED](https://github.com/IBM/node-red-dsx-workflow)
+* [Big Data: 9 Steps to Extract Insight from Unstructured Data](https://www.datamation.com/applications/big-data-9-steps-to-extract-insight-from-unstructured-data.html)
+* [Step by step guide to extract insights from free text](https://www.analyticsvidhya.com/blog/2014/08/step-step-guide-extract-inforation-free-text-unstructured-data/)
+* [Gaining Business Value From Unstructured Data](https://www.crimsonhexagon.com/blog/finding-value-from-unstructured-data/)
 
